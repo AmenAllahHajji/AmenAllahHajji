@@ -10,7 +10,7 @@
 
 ###
 
-<p data-importer="text" align="left">Software Engineering student | AI and data enthusiast<br>I’m a first-year software engineering student with a strong passion for software development and data science. I enjoy exploring new technologies and building practical projects that solve real-world problems through data-driven solutions. I'm always eager to learn, grow, and contribute to meaningful innovations.</p>
+<p data-importer="text" align="left">Software Engineering student | AI and data enthusiast<br>I’m a second-year software engineering student with a strong passion for software development and data science. I enjoy exploring new technologies and building practical projects that solve real-world problems through data-driven solutions. I'm always eager to learn, grow, and contribute to meaningful innovations.</p>
 
 ###
 
