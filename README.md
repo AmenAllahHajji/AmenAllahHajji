@@ -8,6 +8,12 @@ I'm a software engineering student in Tunis. I build practical applications arou
 <br/>
 <img src="https://skillicons.dev/icons?i=nodejs,express,tailwind,postgres,mysql,sqlite,docker,git,github,androidstudio&theme=dark&perline=10" alt="Databases and tools" />
 
+## Activity
+
+<p align="center">
+<img width="70%" src="https://streak-stats.demolab.com?user=AmenAllahHajji&hide_border=true&background=0B1020&ring=34D399&fire=8B7CF6&currStreakLabel=34D399&sideLabels=E5E7EB&sideNums=E5E7EB&currStreakNum=E5E7EB&dates=9CA3AF" alt="Contribution streak" />
+</p>
+
 ## Contact
 
 Open to collaboration and new opportunities.
