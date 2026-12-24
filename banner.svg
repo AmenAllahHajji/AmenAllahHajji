@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Amen Allah Hajji, software engineering student">
+<style>text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.p{stroke-dasharray:700;animation:d 3s ease-out both}@keyframes d{from{stroke-dashoffset:700}to{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.p{animation:none}}</style>
+<rect width="1200" height="300" rx="18" fill="#0B1020"/>
+<g stroke="#2E2A5E" stroke-width="1.5" fill="none"><path d="M760 70L850 45"/><path d="M850 45L940 105"/><path d="M940 105L1050 60"/><path d="M1050 60L1130 140"/><path d="M1130 140L1010 190"/><path d="M1010 190L940 105"/><path d="M1010 190L880 175"/><path d="M880 175L760 70"/><path d="M880 175L790 240"/><path d="M790 240L940 260"/><path d="M940 260L1010 190"/><path d="M940 260L1100 250"/><path d="M1100 250L1130 140"/><path d="M880 175L940 105"/></g>
+<path class="p" d="M760 70L850 45L940 105L1010 190L1130 140" stroke="#34D399" stroke-width="3" fill="none"/><circle cx="760" cy="70" r="9" fill="#34D399"/><circle cx="850" cy="45" r="9" fill="#34D399"/><circle cx="940" cy="105" r="9" fill="#34D399"/><circle cx="1050" cy="60" r="5" fill="#8B7CF6"/><circle cx="1130" cy="140" r="9" fill="#34D399"/><circle cx="1010" cy="190" r="9" fill="#34D399"/><circle cx="880" cy="175" r="5" fill="#8B7CF6"/><circle cx="790" cy="240" r="5" fill="#8B7CF6"/><circle cx="940" cy="260" r="5" fill="#8B7CF6"/><circle cx="1100" cy="250" r="5" fill="#8B7CF6"/>
+<text x="64" y="125" font-size="54" font-weight="700" fill="#F3F4F6">Amen Allah Hajji</text>
+<text x="66" y="170" font-size="23" fill="#34D399">Software Engineering Student</text>
+<text x="66" y="226" font-size="19" fill="#A5ADBF">Turning curiosity into code, and ideas into reality.</text>
+</svg>
