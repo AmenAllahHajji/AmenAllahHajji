@@ -2,14 +2,6 @@
 
 I'm a software engineering student in Tunis. I build practical applications around full-stack development, AI and data, with a particular interest in graph theory, access control and UX design.
 
-## Selected work
-
-| Project | What it is | Built with |
-|:--|:--|:--|
-| **AROMA-X** | Café and restaurant management SaaS: digital menu, reservations, online payment, live order tracking | React, TypeScript, NestJS, PostgreSQL |
-| [**Continuum**](https://github.com/Yassine-Drira/Continuum) | Contributor on MCP and developer experience: HTTP/SSE team mode, tests | Python, FastMCP, PostgreSQL |
-| **Portfolio** | My personal professional website | Web |
-
 ## Toolbox
 
 <img src="https://skillicons.dev/icons?i=python,ts,js,c,cpp,react,nextjs,angular,nestjs,fastapi&theme=dark&perline=10" alt="Languages and frameworks" />
