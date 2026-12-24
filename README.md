@@ -1,6 +1,6 @@
 <img src="banner.svg" width="100%" alt="Amen Allah Hajji, Software Engineering Student" />
 
-I'm a software engineering student in Tunis. I build practical applications around full-stack development, AI and data, with a particular interest in graph theory, access control and UX design.
+I'm a second-year Software Engineering student passionate about software development, Artificial Intelligence, and Data Science. I enjoy exploring modern technologies, building practical applications, and transforming creative ideas into solutions that solve real-world problems.
 
 ## Toolbox
 
